@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                /* Or ES2020, depending on your target audience */
+    "module": "CommonJS",              /* Use "ESNext" if you are building an ESM-only package */
+    "moduleResolution": "node",
+    "declaration": true,               /* Generates corresponding '.d.ts' files */
+    "outDir": "./dist",                /* Redirect output structure to the dist folder */
+    "strict": true,                    /* Enable all strict type-checking options */
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}
