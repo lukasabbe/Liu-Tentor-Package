@@ -32,7 +32,7 @@ export const getCourseStatistic = async (courseCode: string): Promise<DataCourse
 }
 
 
-type DataCourseStatistic = {
+export type DataCourseStatistic = {
     courseCode: string,
     courseTitle: LanguageContent,
     lastUpdatedTimestamp: string,
@@ -40,13 +40,13 @@ type DataCourseStatistic = {
     evaluationReports: EvaliuateData[]
 }
 
-type EvaliuateData = {
+export type EvaliuateData = {
     reportId: number,
     reportDate: string,
     scores: Scores
 }
 
-type Scores = {
+export type Scores = {
     1: number,
     2: number,
     3: number,
@@ -54,18 +54,18 @@ type Scores = {
     5: number
 }
 
-type LanguageContent = {
+export type LanguageContent = {
     en: string,
     sv: string
 }
 
-type Grade = {
+export type Grade = {
     grade: string,
     gradeOrder: number,
     quantity: number
 }
 
-type Module = {
+export type Module = {
     moduleCode: string,
     moduleTitle: LanguageContent
     date: string,
